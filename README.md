@@ -11,7 +11,7 @@ This project has only been compiled and tested on macOS. A few modifications mig
 ### Installing
 
 ```
-git clone https://github.com/fica99/Lem_in.git
+git clone https://github.com/ficarolls/Lem_in.git
 cd Lem_in
 make
 ```
